@@ -92,6 +92,7 @@ export const AboutPage = ({ copy }: AboutPageProps): ReactElement => {
         <div className="space-y-4">
           <h2 className="text-xl font-semibold">{copy.aboutPhotoTitle}</h2>
           <div className="mb-4">
+            {/* eslint-disable-next-line @next/next/no-img-element -- responsive static photo, sized by CSS */}
             <img
               src={authorPhotoUrl}
               alt="Kyle Brooks after Aikidō training and an exam at WSV on July 2, 2026"

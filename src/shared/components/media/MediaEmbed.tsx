@@ -84,6 +84,7 @@ export const MediaEmbed = ({ media, locale = 'en' }: MediaEmbedProps): ReactElem
   if (media.type === 'image') {
     return (
       <figure className="w-full overflow-hidden rounded-xl border surface-border surface">
+        {/* eslint-disable-next-line @next/next/no-img-element -- arbitrary external media URLs from content */}
         <img src={media.url} alt="Reference" className="w-full object-cover" loading="lazy" />
       </figure>
     );
