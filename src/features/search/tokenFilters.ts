@@ -8,8 +8,7 @@ type BeltGrade = Extract<
 >;
 
 export type SearchTokenFilter =
-  | { kind: 'type'; value: SearchResultType }
-  | { kind: 'belt'; grade: BeltGrade };
+  { kind: 'type'; value: SearchResultType } | { kind: 'belt'; grade: BeltGrade };
 
 const TYPE_TOKENS: Record<Locale, Record<string, SearchResultType>> = {
   en: {

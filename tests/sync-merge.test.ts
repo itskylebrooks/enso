@@ -232,9 +232,7 @@ describe('mergeSyncPayload', () => {
             updatedAt: 10,
           },
         ],
-        bookmarkCollections: [
-          { id: 'bc1', techniqueId: 't1', collectionId: 'c1', createdAt: 10 },
-        ],
+        bookmarkCollections: [{ id: 'bc1', techniqueId: 't1', collectionId: 'c1', createdAt: 10 }],
       },
     }).db;
     const next = buildPayload({

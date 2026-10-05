@@ -166,11 +166,14 @@ export const OnboardingTourOverlay = ({
 
   const scheduleTargetClear = useCallback(() => {
     if (clearTargetTimeoutRef.current) return;
-    clearTargetTimeoutRef.current = window.setTimeout(() => {
-      setTargetElement(null);
-      setTargetRect(null);
-      clearTargetTimeoutRef.current = null;
-    }, prefersReducedMotion ? 80 : 320);
+    clearTargetTimeoutRef.current = window.setTimeout(
+      () => {
+        setTargetElement(null);
+        setTargetRect(null);
+        clearTargetTimeoutRef.current = null;
+      },
+      prefersReducedMotion ? 80 : 320,
+    );
   }, [prefersReducedMotion]);
 
   useFocusTrap(isOpen, panelRef, onSkip);
@@ -380,7 +383,8 @@ export const OnboardingTourOverlay = ({
     const isMobile = viewportWidth < 768;
     const applyMobilePanelOffsets =
       isMobile &&
-      (geometrySegment.id === 'techniques-filters' || geometrySegment.id === 'bookmarks-collections');
+      (geometrySegment.id === 'techniques-filters' ||
+        geometrySegment.id === 'bookmarks-collections');
     const heightOffset = applyMobilePanelOffsets ? (geometrySegment.spotlightHeightOffset ?? 0) : 0;
     const spotlightHeight = Math.min(
       targetRect.height + paddingY * 2 + heightOffset,
@@ -619,15 +623,15 @@ export const OnboardingTourOverlay = ({
           height: { duration: 0 },
           opacity: { duration: 0.28, ease: 'easeOut' },
         } as const)
-    : isEntering
-      ? ({
-          top: { duration: 0 },
-          left: { duration: 0 },
-          width: { duration: 0 },
-          height: { duration: 0 },
-          opacity: { duration: 0.14, ease: 'easeOut' },
-        } as const)
-      : ({ duration: 0.2, ease: [0.22, 1, 0.36, 1] } as const);
+      : isEntering
+        ? ({
+            top: { duration: 0 },
+            left: { duration: 0 },
+            width: { duration: 0 },
+            height: { duration: 0 },
+            opacity: { duration: 0.14, ease: 'easeOut' },
+          } as const)
+        : ({ duration: 0.2, ease: [0.22, 1, 0.36, 1] } as const);
   const panelTransition = prefersReducedMotion
     ? ({ duration: 0.01 } as const)
     : isExamsStepEntering
@@ -639,16 +643,16 @@ export const OnboardingTourOverlay = ({
           scale: { duration: 0 },
           opacity: { duration: 0.28, ease: 'easeOut' },
         } as const)
-    : isEntering
-      ? ({
-          top: { duration: 0 },
-          left: { duration: 0 },
-          width: { duration: 0 },
-          y: { duration: 0 },
-          scale: { duration: 0 },
-          opacity: { duration: 0.12, ease: 'easeOut' },
-        } as const)
-      : ({ duration: 0.2, ease: [0.22, 1, 0.36, 1] } as const);
+      : isEntering
+        ? ({
+            top: { duration: 0 },
+            left: { duration: 0 },
+            width: { duration: 0 },
+            y: { duration: 0 },
+            scale: { duration: 0 },
+            opacity: { duration: 0.12, ease: 'easeOut' },
+          } as const)
+        : ({ duration: 0.2, ease: [0.22, 1, 0.36, 1] } as const);
   const dialogTitleId = completionVisible
     ? 'onboarding-tour-complete-title'
     : `onboarding-tour-${segment.id}-title`;
@@ -780,7 +784,10 @@ export const OnboardingTourOverlay = ({
                 <h2 id={dialogTitleId} className="text-lg font-semibold leading-tight">
                   {segmentCopy.title}
                 </h2>
-                <p id={dialogDescriptionId} className="text-sm text-subtle line-clamp-3 md:line-clamp-none">
+                <p
+                  id={dialogDescriptionId}
+                  className="text-sm text-subtle line-clamp-3 md:line-clamp-none"
+                >
                   {segmentCopy.description}
                 </p>
               </div>

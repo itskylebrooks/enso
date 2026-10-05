@@ -49,9 +49,7 @@ export const StudyStatusButton = ({
       <div
         className={classNames(
           'inline-flex items-stretch overflow-hidden rounded-lg border shadow-sm',
-          selected
-            ? 'btn-contrast'
-            : 'btn-tonal',
+          selected ? 'btn-contrast' : 'btn-tonal',
         )}
       >
         <motion.span

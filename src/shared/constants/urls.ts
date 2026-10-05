@@ -37,9 +37,7 @@ export const parseTechniquePath = (
   pathname: string,
   search = '',
 ): { slug: string; trainerId?: string; entry?: EntryMode } | null => {
-  const match = /^\/library\/techniques\/([^/?#]+)(?:\/([^/?#]+))?(?:\/([^/?#]+))?/.exec(
-    pathname,
-  );
+  const match = /^\/library\/techniques\/([^/?#]+)(?:\/([^/?#]+))?(?:\/([^/?#]+))?/.exec(pathname);
 
   if (!match) {
     return null;

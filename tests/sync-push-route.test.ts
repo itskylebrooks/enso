@@ -1,5 +1,9 @@
 import { describe, expect, it, vi } from 'vitest';
-import { buildHomepageState, buildSettingsState, buildSyncPayloadData } from '../src/lib/backend/syncMerge';
+import {
+  buildHomepageState,
+  buildSettingsState,
+  buildSyncPayloadData,
+} from '../src/lib/backend/syncMerge';
 import type { SyncPayloadData } from '../src/lib/supabase/types';
 
 const mocks = vi.hoisted(() => ({

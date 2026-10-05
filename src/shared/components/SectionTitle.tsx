@@ -21,9 +21,7 @@ export const SectionTitle = ({
           : 'text-[0.6875rem] font-medium tracking-[0.18em] uppercase',
         muted && 'text-muted',
       )}
-      style={
-        isSettingsVariant ? undefined : { fontVariant: 'small-caps', letterSpacing: '0.18em' }
-      }
+      style={isSettingsVariant ? undefined : { fontVariant: 'small-caps', letterSpacing: '0.18em' }}
     >
       {children}
     </h3>

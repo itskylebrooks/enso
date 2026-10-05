@@ -2,7 +2,14 @@ import type { ReactElement } from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import type { Copy } from '../../../shared/constants/i18n';
-import type { Exercise, GlossaryTerm, Grade, Locale, Progress, Technique } from '../../../shared/types';
+import type {
+  Exercise,
+  GlossaryTerm,
+  Grade,
+  Locale,
+  Progress,
+  Technique,
+} from '../../../shared/types';
 import { QuoteRotator } from './QuoteRotator';
 import { getAllQuotes, type Quote } from '@shared/data/quotes';
 import { getGradeStyle, gradeLabel } from '@shared/styles/belts';
@@ -313,7 +320,6 @@ export const HomePage = ({
             </div>
           </button>
         </div>
-
       </div>
     </div>
   );

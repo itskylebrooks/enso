@@ -101,9 +101,7 @@ describe('sync controller model', () => {
           updatedAt: 14,
         },
       ],
-      bookmarkCollections: [
-        { id: 'bc1', collectionId: 'c1', techniqueId: 't1', createdAt: 15 },
-      ],
+      bookmarkCollections: [{ id: 'bc1', collectionId: 'c1', techniqueId: 't1', createdAt: 15 }],
       glossaryBookmarkCollections: [
         { id: 'gbc1', collectionId: 'c1', termId: 'ma-ai', createdAt: 16 },
       ],

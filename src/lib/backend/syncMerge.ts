@@ -81,10 +81,7 @@ export const getTombstonesUpdatedAt = (tombstones: SyncTombstones): number => {
   }, 0);
 };
 
-export const computeDBUpdatedAt = (
-  db: SyncedDBState,
-  tombstones: SyncTombstones = {},
-): number => {
+export const computeDBUpdatedAt = (db: SyncedDBState, tombstones: SyncTombstones = {}): number => {
   const progressUpdated = db.progress.reduce(
     (max, entry) => Math.max(max, entry.updatedAt ?? 0),
     0,
@@ -330,11 +327,7 @@ const stableStringify = (value: unknown): string => {
     .join(',')}}`;
 };
 
-const pickRecord = <T>(
-  left: T,
-  right: T,
-  getUpdatedAt: (entry: T) => number,
-): T => {
+const pickRecord = <T>(left: T, right: T, getUpdatedAt: (entry: T) => number): T => {
   const leftUpdatedAt = getNormalizedTimestamp(getUpdatedAt(left));
   const rightUpdatedAt = getNormalizedTimestamp(getUpdatedAt(right));
 
@@ -399,12 +392,12 @@ const mergeStudyStatus = (
   return Object.fromEntries(merged.sort(([left], [right]) => left.localeCompare(right)));
 };
 
-const mergeTombstones = (
-  local: SyncTombstones,
-  remote: SyncTombstones,
-): SyncTombstones => {
+const mergeTombstones = (local: SyncTombstones, remote: SyncTombstones): SyncTombstones => {
   const merged: SyncTombstones = {};
-  [...Object.entries(sanitizeSyncTombstones(local)), ...Object.entries(sanitizeSyncTombstones(remote))]
+  [
+    ...Object.entries(sanitizeSyncTombstones(local)),
+    ...Object.entries(sanitizeSyncTombstones(remote)),
+  ]
     .sort(([left], [right]) => left.localeCompare(right))
     .forEach(([key, deletedAt]) => {
       merged[key] = Math.max(merged[key] ?? 0, deletedAt);
@@ -538,7 +531,11 @@ export const mergeSyncPayload = (
     settings: mergedSettings,
     homepage: mergedHomepage,
     timestamps: {
-      db: Math.max(localDbUpdatedAt, remoteDbUpdatedAt, computeDBUpdatedAt(mergedDb, mergedTombstones)),
+      db: Math.max(
+        localDbUpdatedAt,
+        remoteDbUpdatedAt,
+        computeDBUpdatedAt(mergedDb, mergedTombstones),
+      ),
       settings: Math.max(localSettingsUpdatedAt, remoteSettingsUpdatedAt),
       homepage: Math.max(localHomepageUpdatedAt, remoteHomepageUpdatedAt),
     },

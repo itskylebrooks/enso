@@ -85,7 +85,9 @@ export const getGradeStyle = (
   // If isDark is provided, use direct theme-aware colors.
   // Otherwise use CSS variables so labels adapt to runtime theme changes.
   const color =
-    typeof isDark === 'boolean' ? getAdaptiveTextColor(grade, isDark) : getCssVariableTextColor(grade);
+    typeof isDark === 'boolean'
+      ? getAdaptiveTextColor(grade, isDark)
+      : getCssVariableTextColor(grade);
   const borderColor = grade.startsWith('dan') ? 'var(--belt-dan-border)' : undefined;
   return { backgroundColor, color, borderColor };
 };

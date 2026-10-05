@@ -96,14 +96,7 @@ export const beltRequirements: Record<Grade, BeltRequirement> = {
     },
   },
   kyu2: {
-    termSlugs: [
-      'koshi-nage',
-      'ushiro-ryote-tori',
-      'zanshin',
-      'awase',
-      'kata-tori',
-      'hito-emi',
-    ],
+    termSlugs: ['koshi-nage', 'ushiro-ryote-tori', 'zanshin', 'awase', 'kata-tori', 'hito-emi'],
     basics: {
       en: [
         'Demonstrate stronger center control during larger projections.',

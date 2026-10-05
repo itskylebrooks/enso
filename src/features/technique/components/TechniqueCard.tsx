@@ -121,10 +121,10 @@ export const TechniqueCard = ({
   const directionTagLabel = bookmarkedVariant ? labelByMode[bookmarkedVariant.direction] : null;
 
   const selectedVersion = bookmarkedVariant?.versionId
-    ? technique.versions.find(
+    ? (technique.versions.find(
         (version) =>
           version.id === bookmarkedVariant.versionId && version.hanmi === bookmarkedVariant.hanmi,
-      ) ?? technique.versions.find((version) => version.id === bookmarkedVariant.versionId)
+      ) ?? technique.versions.find((version) => version.id === bookmarkedVariant.versionId))
     : undefined;
 
   const trainerInitials =
@@ -227,7 +227,9 @@ export const TechniqueCard = ({
           {showJapanese && technique.jp && (
             <div className="text-xs text-subtle truncate">{technique.jp}</div>
           )}
-          {showVariantMetaInHeader && <div className="text-xs text-subtle truncate">{variantMetaText}</div>}
+          {showVariantMetaInHeader && (
+            <div className="text-xs text-subtle truncate">{variantMetaText}</div>
+          )}
         </div>
         <div
           className={
@@ -277,11 +279,7 @@ export const TechniqueCard = ({
             </div>
           )
         )}
-        {levelBadgePlacement === 'footer' && (
-          <div className="shrink-0 self-end">
-            {levelBadge}
-          </div>
-        )}
+        {levelBadgePlacement === 'footer' && <div className="shrink-0 self-end">{levelBadge}</div>}
       </div>
     </motion.div>
   );

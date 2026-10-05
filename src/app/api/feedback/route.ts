@@ -1,9 +1,6 @@
 import crypto from 'node:crypto';
 import { NextResponse } from 'next/server';
-import {
-  FeedbackSubmissionSchema,
-  type ParsedFeedbackSubmission,
-} from '@shared/schemas/feedback';
+import { FeedbackSubmissionSchema, type ParsedFeedbackSubmission } from '@shared/schemas/feedback';
 
 export const runtime = 'nodejs';
 

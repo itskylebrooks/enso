@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { matchesSearchTokenFilter, parseSearchFilterToken } from '../src/features/search/tokenFilters';
+import {
+  matchesSearchTokenFilter,
+  parseSearchFilterToken,
+} from '../src/features/search/tokenFilters';
 
 describe('search token filters', () => {
   it('parses English content-type tokens case-insensitively', () => {

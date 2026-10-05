@@ -82,10 +82,7 @@ export const useContextSidebarPinState = (): ContextPanelRailValue => {
   return { isPinned, togglePin };
 };
 
-export const ContextPanelRail = ({
-  pinState,
-  ...props
-}: ContextPanelRailProps): ReactNode => {
+export const ContextPanelRail = ({ pinState, ...props }: ContextPanelRailProps): ReactNode => {
   if (pinState) {
     return <ContextPanelRailInner {...props} pinState={pinState} />;
   }

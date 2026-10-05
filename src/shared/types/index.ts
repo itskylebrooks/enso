@@ -3,16 +3,7 @@ export type Locale = 'en' | 'de';
 export type MediaType = 'youtube' | 'gumlet' | 'gumlet-dab' | 'link' | 'image';
 
 export type Grade =
-  | 'kyu5'
-  | 'kyu4'
-  | 'kyu3'
-  | 'kyu2'
-  | 'kyu1'
-  | 'dan1'
-  | 'dan2'
-  | 'dan3'
-  | 'dan4'
-  | 'dan5';
+  'kyu5' | 'kyu4' | 'kyu3' | 'kyu2' | 'kyu1' | 'dan1' | 'dan2' | 'dan3' | 'dan4' | 'dan5';
 
 export type EntryMode = 'irimi' | 'tenkan' | 'omote' | 'ura';
 
@@ -217,21 +208,10 @@ export type AppRoute =
   | 'feedback';
 
 export type LibraryRoutine =
-  | 'warm-up'
-  | 'cooldown'
-  | 'mobility'
-  | 'strength'
-  | 'skill'
-  | 'recovery';
+  'warm-up' | 'cooldown' | 'mobility' | 'strength' | 'skill' | 'recovery';
 
 export type PracticeCategory =
-  | 'mobility'
-  | 'strength'
-  | 'core'
-  | 'balance'
-  | 'coordination'
-  | 'power'
-  | 'recovery';
+  'mobility' | 'strength' | 'core' | 'balance' | 'coordination' | 'power' | 'recovery';
 
 export type PracticeEquipment = 'none' | 'mat' | 'resistance-band';
 
@@ -271,13 +251,7 @@ export type Exercise = {
 };
 
 export type ChildrenGameMaterial =
-  | 'none'
-  | 'soft-balls'
-  | 'mat-floor'
-  | 'werewolves-game'
-  | 'indiaca'
-  | 'blindfolds'
-  | 'coasters';
+  'none' | 'soft-balls' | 'mat-floor' | 'werewolves-game' | 'indiaca' | 'blindfolds' | 'coasters';
 
 export type ChildrenGameSetting = 'outdoor' | 'indoor' | 'evening';
 

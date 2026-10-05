@@ -51,15 +51,7 @@ export const ContentFeedbackSchema = BaseSchema.extend({
   kind: z.literal('content'),
   target: z
     .object({
-      entityType: z.enum([
-        'technique',
-        'exercise',
-        'routine',
-        'form',
-        'glossary',
-        'exam',
-        'other',
-      ]),
+      entityType: z.enum(['technique', 'exercise', 'routine', 'form', 'glossary', 'exam', 'other']),
       mode: z.enum(['edit', 'new']),
       entityId: z.string().trim().max(256).optional(),
       variantKey: VariantKeySchema.optional(),

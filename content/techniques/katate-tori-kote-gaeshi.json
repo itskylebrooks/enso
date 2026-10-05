@@ -64,9 +64,7 @@
           }
         ]
       },
-      "entries": [
-        "tenkan"
-      ]
+      "entries": ["tenkan"]
     },
     {
       "id": "v-base",
@@ -109,9 +107,7 @@
           }
         ]
       },
-      "entries": [
-        "tenkan"
-      ]
+      "entries": ["tenkan"]
     }
   ]
 }

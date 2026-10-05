@@ -22,7 +22,9 @@
   "equipment": ["none"],
   "safetyNotes": {
     "en": ["Keep neck relaxed and reduce range if the shoulder pinches."],
-    "de": ["Nacken entspannt halten und den Bewegungsumfang bei Einklemmen in der Schulter reduzieren."]
+    "de": [
+      "Nacken entspannt halten und den Bewegungsumfang bei Einklemmen in der Schulter reduzieren."
+    ]
   },
   "aikidoContext": {
     "en": "Supports circular arm connection in kokyu-ho, tenkan, and projection entries.",

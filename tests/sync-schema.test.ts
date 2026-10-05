@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { buildHomepageState, buildSettingsState, buildSyncPayloadData } from '../src/lib/backend/syncMerge';
+import {
+  buildHomepageState,
+  buildSettingsState,
+  buildSyncPayloadData,
+} from '../src/lib/backend/syncMerge';
 import { SyncPayloadSchema } from '../src/lib/backend/syncSchema';
 
 const buildPayload = () =>

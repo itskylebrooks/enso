@@ -29,7 +29,14 @@ import {
   Send,
   X,
 } from 'lucide-react';
-import { useCallback, useEffect, useMemo, useState, type ReactElement, type ReactNode } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactElement,
+  type ReactNode,
+} from 'react';
 import { getFeedbackCopy } from './feedbackCopy';
 import { routineCollections } from '../home/routinesData';
 import {
@@ -255,8 +262,7 @@ export const FeedbackPage = ({
         collection.presets.map((preset) => ({
           value: `${category}/${preset.id}`,
           label: preset.title[locale] || preset.title.en,
-          group:
-            copy.examsPage.routines.find((item) => item.id === category)?.title ?? category,
+          group: copy.examsPage.routines.find((item) => item.id === category)?.title ?? category,
         })),
       ),
     [copy.examsPage.routines, locale],
@@ -378,9 +384,10 @@ export const FeedbackPage = ({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
-      const result = (await response.json().catch(() => null)) as
-        | { ok?: boolean; message?: string }
-        | null;
+      const result = (await response.json().catch(() => null)) as {
+        ok?: boolean;
+        message?: string;
+      } | null;
       if (!response.ok || !result?.ok) throw new Error(result?.message || t.submitError);
       window.localStorage.removeItem(FEEDBACK_DRAFT_KEY);
       setReviewOpen(false);
@@ -631,7 +638,9 @@ export const FeedbackPage = ({
               placeholder="https://"
               className={inputClass(showErrors && !validation.url)}
             />
-            {showErrors && !validation.url && <p className="text-xs text-red-500">{t.invalidUrl}</p>}
+            {showErrors && !validation.url && (
+              <p className="text-xs text-red-500">{t.invalidUrl}</p>
+            )}
           </Field>
         </div>
         <Field label={t.content.contributor}>
@@ -744,9 +753,7 @@ export const FeedbackPage = ({
       )}
 
       <Field
-        label={
-          draft.content.mode === 'new' ? t.content.detailsNewLabel : t.content.detailsLabel
-        }
+        label={draft.content.mode === 'new' ? t.content.detailsNewLabel : t.content.detailsLabel}
         error={showErrors && !validation.details}
       >
         <textarea
@@ -985,12 +992,18 @@ export const FeedbackPage = ({
             </section>
 
             {showErrors && !canReview && (
-              <p role="alert" className="rounded-xl border border-red-500 px-4 py-3 text-sm text-red-500">
+              <p
+                role="alert"
+                className="rounded-xl border border-red-500 px-4 py-3 text-sm text-red-500"
+              >
                 {t.required}
               </p>
             )}
             {submissionState === 'error' && (
-              <p role="alert" className="rounded-xl border border-red-500 px-4 py-3 text-sm text-red-500">
+              <p
+                role="alert"
+                className="rounded-xl border border-red-500 px-4 py-3 text-sm text-red-500"
+              >
                 {submitError || t.submitError}
               </p>
             )}

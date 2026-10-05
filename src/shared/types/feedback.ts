@@ -83,6 +83,4 @@ export type BugFeedbackSubmission = FeedbackBase & {
 };
 
 export type FeedbackSubmissionV2 =
-  | ContentFeedbackSubmission
-  | AppIdeaSubmission
-  | BugFeedbackSubmission;
+  ContentFeedbackSubmission | AppIdeaSubmission | BugFeedbackSubmission;

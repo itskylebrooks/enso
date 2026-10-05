@@ -146,8 +146,7 @@ export const useSyncController = ({
   );
 
   const isLocalStateReadyForSync = useCallback(
-    (): boolean =>
-      isDBReadyRef.current && Boolean(preferencesSyncRef.current?.isReady()),
+    (): boolean => isDBReadyRef.current && Boolean(preferencesSyncRef.current?.isReady()),
     [preferencesSyncRef],
   );
 

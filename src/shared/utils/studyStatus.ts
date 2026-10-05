@@ -1,4 +1,9 @@
-import type { StudyStatus, StudyStatusEntry, StudyStatusMap, TechniqueVariantKey } from '@shared/types';
+import type {
+  StudyStatus,
+  StudyStatusEntry,
+  StudyStatusMap,
+  TechniqueVariantKey,
+} from '@shared/types';
 import { toVariantStorageKey } from './variantKeys';
 
 export type StudyItemType = 'technique' | 'term' | 'exercise';
@@ -12,10 +17,8 @@ const STUDY_STATUS_SET = new Set<StudyStatus>(STUDY_STATUS_VALUES);
 export const buildStudyItemKey = (type: StudyItemType, slug: string): string =>
   `${type}:${slug.trim()}`;
 
-export const buildTechniqueVariantStudyKey = (
-  slug: string,
-  variant: TechniqueVariantKey,
-): string => `${buildStudyItemKey('technique', slug)}:${toVariantStorageKey(variant)}`;
+export const buildTechniqueVariantStudyKey = (slug: string, variant: TechniqueVariantKey): string =>
+  `${buildStudyItemKey('technique', slug)}:${toVariantStorageKey(variant)}`;
 
 export const cycleStudyStatus = (status: StudyStatus): StudyStatus => {
   if (status === 'none') return 'practice';

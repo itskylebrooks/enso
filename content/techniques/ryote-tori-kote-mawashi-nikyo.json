@@ -13,12 +13,7 @@
     "en": "Coming soon.",
     "de": "Kommt bald."
   },
-  "tags": [
-    "exam-program",
-    "german-aikido-federation",
-    "ryote-tori",
-    "kote-mawashi-nikyo"
-  ],
+  "tags": ["exam-program", "german-aikido-federation", "ryote-tori", "kote-mawashi-nikyo"],
   "versions": [
     {
       "id": "v-base",
@@ -29,21 +24,15 @@
           "de": "Kommt bald."
         },
         "notes": {
-          "en": [
-            "Coming soon."
-          ],
-          "de": [
-            "Kommt bald."
-          ]
+          "en": ["Coming soon."],
+          "de": ["Kommt bald."]
         }
       },
       "context": {
         "en": "Coming soon.",
         "de": "Kommt bald."
       },
-      "entries": [
-        "irimi"
-      ]
+      "entries": ["irimi"]
     }
   ]
 }

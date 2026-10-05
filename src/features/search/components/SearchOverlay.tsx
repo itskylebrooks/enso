@@ -634,7 +634,9 @@ export const SearchOverlay = ({
                                 onToggleTechniqueBookmark?.(result.item.id);
                               }}
                               aria-label={
-                                progress.find((p) => p.techniqueId === result.item.id && p.bookmarked)
+                                progress.find(
+                                  (p) => p.techniqueId === result.item.id && p.bookmarked,
+                                )
                                   ? 'Unbookmark'
                                   : 'Bookmark'
                               }
@@ -650,7 +652,10 @@ export const SearchOverlay = ({
                                         : copy.collectionsStudyStable
                                     }
                                   >
-                                    <StudyStatusIcon status={resultStudyStatus} className="h-3 w-3" />
+                                    <StudyStatusIcon
+                                      status={resultStudyStatus}
+                                      className="h-3 w-3"
+                                    />
                                   </span>
                                 )}
                                 {progress.find(
@@ -701,7 +706,10 @@ export const SearchOverlay = ({
                                         : copy.collectionsStudyStable
                                     }
                                   >
-                                    <StudyStatusIcon status={resultStudyStatus} className="h-3 w-3" />
+                                    <StudyStatusIcon
+                                      status={resultStudyStatus}
+                                      className="h-3 w-3"
+                                    />
                                   </span>
                                 )}
                                 {glossaryProgress.find(
@@ -752,7 +760,10 @@ export const SearchOverlay = ({
                                         : copy.collectionsStudyStable
                                     }
                                   >
-                                    <StudyStatusIcon status={resultStudyStatus} className="h-3 w-3" />
+                                    <StudyStatusIcon
+                                      status={resultStudyStatus}
+                                      className="h-3 w-3"
+                                    />
                                   </span>
                                 )}
                                 {exerciseProgress.find(

@@ -381,5 +381,5 @@ export const routineCollections: Record<LibraryRoutine, RoutineCollection> = {
   },
 };
 
-export const getLocalized = <T>(value: Localized<T>, locale: Locale): T => value[locale] ?? value.en;
-
+export const getLocalized = <T>(value: Localized<T>, locale: Locale): T =>
+  value[locale] ?? value.en;

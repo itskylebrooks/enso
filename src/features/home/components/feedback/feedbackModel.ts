@@ -6,7 +6,14 @@ import type {
   FeedbackSubmissionV2,
   FeedbackType,
 } from '@shared/types/feedback';
-import type { Direction, Grade, Hanmi, Locale, TechniqueVariantKey, WeaponKind } from '@shared/types';
+import type {
+  Direction,
+  Grade,
+  Hanmi,
+  Locale,
+  TechniqueVariantKey,
+  WeaponKind,
+} from '@shared/types';
 
 export const FEEDBACK_DRAFT_KEY = 'enso.feedbackDraft.v2';
 export const LEGACY_FEEDBACK_DRAFT_KEY = 'enso.feedbackDraft';
@@ -109,9 +116,9 @@ const isContentType = (value: unknown): value is FeedbackContentType =>
   value === 'glossary' ||
   value === 'exam' ||
   value === 'other';
-const isMode = (value: unknown): value is FeedbackContentMode => value === 'edit' || value === 'new';
-const isHanmi = (value: unknown): value is Hanmi =>
-  value === 'ai-hanmi' || value === 'gyaku-hanmi';
+const isMode = (value: unknown): value is FeedbackContentMode =>
+  value === 'edit' || value === 'new';
+const isHanmi = (value: unknown): value is Hanmi => value === 'ai-hanmi' || value === 'gyaku-hanmi';
 const isDirection = (value: unknown): value is Direction =>
   value === 'irimi' || value === 'tenkan' || value === 'omote' || value === 'ura';
 const isWeapon = (value: unknown): value is WeaponKind =>
@@ -245,7 +252,8 @@ export const migrateLegacyDraft = (legacy: Record<string, unknown>): FeedbackDra
     draft.content.includeVariant = true;
     if (isDirection(variation.direction)) draft.content.variantKey.direction = variation.direction;
     if (isHanmi(variation.stance)) draft.content.variantKey.hanmi = variation.stance;
-    draft.content.attribution = stringValue(variation.trainerCredit) || stringValue(variation.trainer);
+    draft.content.attribution =
+      stringValue(variation.trainerCredit) || stringValue(variation.trainer);
   } else if (selected === 'newTechnique') {
     draft.content.mode = 'new';
     draft.content.contentName = firstText(technique.name);

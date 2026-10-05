@@ -14,14 +14,7 @@
     "en": "A hip throw from a two-handed wrist grab. Tori blends with uke's forward energy, entering to the side and using the hip as a fulcrum to project uke forward in a large, circular motion.",
     "de": "Ein Hüftwurf aus einem beidhändigen Handgelenkgriff. Tori verschmilzt mit Ukes Vorwärtsenergie, tritt zur Seite ein und nutzt die Hüfte als Drehpunkt, um Uke in einer großen, kreisförmigen Bewegung nach vorne zu werfen."
   },
-  "tags": [
-    "koshi-nage",
-    "腰投げ",
-    "throw",
-    "ryote-tori",
-    "irimi",
-    "hip throw"
-  ],
+  "tags": ["koshi-nage", "腰投げ", "throw", "ryote-tori", "irimi", "hip throw"],
   "versions": [
     {
       "id": "v-base",
@@ -54,9 +47,7 @@
         "en": "Koshi-nage is a powerful hip throw that relies on proper timing, deep entry, and leverage rather than strength. It teaches tori to blend with a committed attack and redirect the partner's energy efficiently. Due to the high fall, both tori and uke must be proficient in their roles to ensure safety.",
         "de": "Koshi-nage ist ein kraftvoller Hüftwurf, der auf richtigem Timing, einem tiefen Einstieg und Hebelwirkung anstelle von Kraft beruht. Er lehrt Tori, mit einem engagierten Angriff zu verschmelzen und die Energie des Partners effizient umzulenken. Wegen des hohen Falls müssen sowohl Tori als auch Uke ihre Rollen beherrschen, um die Sicherheit zu gewährleisten."
       },
-      "entries": [
-        "irimi"
-      ]
+      "entries": ["irimi"]
     },
     {
       "id": "v-luhmann",
@@ -91,9 +82,7 @@
         "en": "This is an Irimi (entering) variant of Ryote-tori Koshi-nage that emphasizes a two-step entry (Doppelschritt), a clear up/ down hand rhythm to break balance, and close hip contact to project uke. It is Irimi — you enter and take the space — not a Tenkan (turning) technique. The throw should come from structure and timing, not arm strength.",
         "de": "Dies ist eine Irimi-Variante des Ryote-tori Koshi-nage, die einen Doppelschritt (Doppelschritt), einen klaren Auf-/Ab-Handrhythmus zum Brechen des Gleichgewichts und enge Hüftverbindung zur Projektion von Uke betont. Es ist Irimi — du trittst ein und nimmst den Raum — kein Tenkan (Dreh-Technik). Der Wurf sollte aus Struktur und Timing entstehen, nicht aus Armmuskulatur."
       },
-      "entries": [
-        "irimi"
-      ]
+      "entries": ["irimi"]
     }
   ]
 }

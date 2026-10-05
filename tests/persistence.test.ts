@@ -122,9 +122,7 @@ describe('local-first persistence defaults', () => {
     const current = {
       ...db,
       progress: db.progress.map((entry) =>
-        entry.techniqueId === techniqueId
-          ? { ...entry, bookmarked: true, updatedAt: 100 }
-          : entry,
+        entry.techniqueId === techniqueId ? { ...entry, bookmarked: true, updatedAt: 100 } : entry,
       ),
     };
 

@@ -203,7 +203,9 @@ export const useMotionPreferences = () => {
       // Use the same collapse animation across platforms so mobile panels
       // behave consistently. Only the backdrop animation is platform-specific.
       variants: prefersReducedMotion ? reducedCollapseVariants : reducedCollapseVariants,
-      transition: prefersReducedMotion ? reducedPageTransition : { duration: 0.25, ease: defaultEase },
+      transition: prefersReducedMotion
+        ? reducedPageTransition
+        : { duration: 0.25, ease: defaultEase },
     }),
     [prefersReducedMotion],
   );

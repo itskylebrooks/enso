@@ -13,12 +13,7 @@
     "en": "Coming soon.",
     "de": "Kommt bald."
   },
-  "tags": [
-    "exam-program",
-    "german-aikido-federation",
-    "ushiro-ryokata-tori",
-    "kokyu-nage"
-  ],
+  "tags": ["exam-program", "german-aikido-federation", "ushiro-ryokata-tori", "kokyu-nage"],
   "versions": [
     {
       "id": "v-base",
@@ -29,21 +24,15 @@
           "de": "Kommt bald."
         },
         "notes": {
-          "en": [
-            "Coming soon."
-          ],
-          "de": [
-            "Kommt bald."
-          ]
+          "en": ["Coming soon."],
+          "de": ["Kommt bald."]
         }
       },
       "context": {
         "en": "Coming soon.",
         "de": "Kommt bald."
       },
-      "entries": [
-        "irimi"
-      ]
+      "entries": ["irimi"]
     }
   ]
 }

@@ -220,7 +220,6 @@ export const TermDetailPage = ({
               </div>
             </div>
           </div>
-
         </div>
       </header>
 
@@ -244,9 +243,7 @@ export const TermDetailPage = ({
 
         <div className="order-1 space-y-8 lg:order-2">
           <section className="space-y-3">
-            <h2 className="text-sm uppercase tracking-[0.22em] text-subtle">
-              {definitionLabel}
-            </h2>
+            <h2 className="text-sm uppercase tracking-[0.22em] text-subtle">{definitionLabel}</h2>
             <p className="text-base leading-relaxed text-muted">{definition}</p>
           </section>
 

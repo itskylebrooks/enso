@@ -76,10 +76,7 @@ export const ContextSidebarLayout = ({
     hasMounted && !prefersReducedMotion
       ? 'transition-transform duration-300 ease-[cubic-bezier(0.4,0,0.2,1)]'
       : '';
-  const sidebarInitial =
-    !hasMounted || prefersReducedMotion
-      ? false
-      : { opacity: 0, x: -18 };
+  const sidebarInitial = !hasMounted || prefersReducedMotion ? false : { opacity: 0, x: -18 };
   const sidebarAnimate = shouldReserveSidebar
     ? prefersReducedMotion
       ? { opacity: 1 }
@@ -173,7 +170,9 @@ const ContextPanelRailPinnedProvider = ({
 }: {
   pinState: ContextPanelRailValue;
   children: ReactNode;
-}): ReactElement => <ContextPanelRailProvider value={pinState}>{children}</ContextPanelRailProvider>;
+}): ReactElement => (
+  <ContextPanelRailProvider value={pinState}>{children}</ContextPanelRailProvider>
+);
 
 const PinnedSidebarSection = ({
   label,
@@ -200,9 +199,7 @@ const PinnedSidebarSection = ({
         aria-expanded={isOpen}
         className="px-3 py-2 flex w-full items-center gap-2 cursor-pointer hover:bg-[var(--color-surface-hover)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--color-text)]"
       >
-        <span className="text-xs font-medium tracking-wider uppercase text-subtle">
-          {label}
-        </span>
+        <span className="text-xs font-medium tracking-wider uppercase text-subtle">{label}</span>
         <motion.span
           aria-hidden
           className="ml-auto text-subtle"

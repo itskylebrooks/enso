@@ -1,4 +1,7 @@
-import { FeedbackPage, type FeedbackInitialContext } from '@features/home/components/feedback/FeedbackPage';
+import {
+  FeedbackPage,
+  type FeedbackInitialContext,
+} from '@features/home/components/feedback/FeedbackPage';
 import { ExamGradePage } from '@features/home/components/exams/ExamGradePage';
 import { AboutPage } from '@features/home/components/home/AboutPage';
 import { AdvancedPrograms } from '@features/home/components/home/AdvancedPrograms';

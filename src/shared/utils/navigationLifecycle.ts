@@ -36,9 +36,7 @@ const getLocationKey = (): string => {
 let didRestoreFromBFCache = false;
 
 const detectNavigationEntry = ():
-  | PerformanceNavigationTiming
-  | PerformanceNavigation
-  | undefined => {
+  PerformanceNavigationTiming | PerformanceNavigation | undefined => {
   if (typeof performance === 'undefined') return undefined;
   if ('getEntriesByType' in performance) {
     const entries = performance.getEntriesByType('navigation');

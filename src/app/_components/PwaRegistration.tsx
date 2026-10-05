@@ -49,10 +49,7 @@ export const PwaRegistration = () => {
           }
 
           installingWorker.addEventListener('statechange', () => {
-            if (
-              installingWorker.state === 'installed' &&
-              navigator.serviceWorker.controller
-            ) {
+            if (installingWorker.state === 'installed' && navigator.serviceWorker.controller) {
               installingWorker.postMessage({ type: 'SKIP_WAITING' });
             }
           });

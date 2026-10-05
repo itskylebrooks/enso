@@ -81,7 +81,13 @@ const primaryNav: Array<{
   labelKey: 'examsLink' | 'library' | 'study' | 'teach';
   icon: LucideIcon;
 }> = [
-  { section: 'exams', route: 'exams', tourTarget: 'nav-exams', labelKey: 'examsLink', icon: Compass },
+  {
+    section: 'exams',
+    route: 'exams',
+    tourTarget: 'nav-exams',
+    labelKey: 'examsLink',
+    icon: Compass,
+  },
   {
     section: 'library',
     route: 'library',

@@ -156,7 +156,8 @@ const de: typeof en = {
     namePlaceholder: 'Wie soll der Inhalt heißen?',
     detailsLabel: 'Was soll geändert werden?',
     detailsNewLabel: 'Was soll ergänzt werden?',
-    detailsPlaceholder: 'Beschreibe den hilfreichen Teil mit eigenen Worten. Eine kurze Notiz reicht.',
+    detailsPlaceholder:
+      'Beschreibe den hilfreichen Teil mit eigenen Worten. Eine kurze Notiz reicht.',
     variantToggle: 'Es geht um eine bestimmte Technikvariante',
     variantTitle: 'Technikvariante',
     direction: 'Richtung',

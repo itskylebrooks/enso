@@ -60,7 +60,7 @@ export const LibraryRoutinePage = ({
     [exercises],
   );
   const selectedPreset = activeRoutineSlug
-    ? collection.presets.find((preset) => preset.id === activeRoutineSlug) ?? null
+    ? (collection.presets.find((preset) => preset.id === activeRoutineSlug) ?? null)
     : null;
 
   if (loading) {
@@ -201,13 +201,14 @@ export const LibraryRoutinePage = ({
             ? exercise.summary[locale] || exercise.summary.en
             : copy.examsPage.routineMissingExercise;
           const howTo = exercise?.howTo?.[locale] || exercise?.howTo?.en;
-          const categoryLabel = exercise
-            ? getExerciseCategoryLabel(exercise.category, copy)
-            : null;
+          const categoryLabel = exercise ? getExerciseCategoryLabel(exercise.category, copy) : null;
           const categoryStyle = exercise ? getExerciseCategoryStyle(exercise.category) : null;
 
           return (
-            <article key={`${selectedPreset.id}-${planItem.slug}-${index}`} className="w-full rounded-2xl border surface-border surface p-5 space-y-4">
+            <article
+              key={`${selectedPreset.id}-${planItem.slug}-${index}`}
+              className="w-full rounded-2xl border surface-border surface p-5 space-y-4"
+            >
               <div className="flex items-start justify-between gap-3">
                 <div className="space-y-1">
                   <p className="text-xs uppercase tracking-wide text-subtle">{index + 1}</p>

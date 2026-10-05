@@ -82,10 +82,7 @@ export async function POST(request: Request) {
   const from = process.env.RESEND_FROM_EMAIL ?? 'Enso <onboarding@resend.dev>';
 
   if (!resendApiKey || !hookSecret) {
-    return NextResponse.json(
-      { message: 'Resend email hook is not configured' },
-      { status: 500 },
-    );
+    return NextResponse.json({ message: 'Resend email hook is not configured' }, { status: 500 });
   }
 
   const body = await request.text();

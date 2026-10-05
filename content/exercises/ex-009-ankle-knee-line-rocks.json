@@ -22,7 +22,9 @@
   "equipment": ["none"],
   "safetyNotes": {
     "en": ["Keep the heel grounded and reduce range if the knee feels pinched."],
-    "de": ["Ferse am Boden halten und den Bewegungsumfang reduzieren, wenn das Knie eingeengt wirkt."]
+    "de": [
+      "Ferse am Boden halten und den Bewegungsumfang reduzieren, wenn das Knie eingeengt wirkt."
+    ]
   },
   "aikidoContext": {
     "en": "Helps maintain stable alignment in hanmi, irimi, and tenkan footwork.",

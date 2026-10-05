@@ -96,8 +96,7 @@ const buildTags = (technique: Technique, locale: Locale): TagItem[] => {
     });
 
     const stepsBy = (v as { stepsByEntry?: Record<string, unknown> }).stepsByEntry as
-      | Record<string, unknown>
-      | undefined;
+      Record<string, unknown> | undefined;
     ENTRY_MODE_ORDER.forEach((entry) => {
       if (stepsBy?.[entry] || v.mediaByEntry?.[entry]) entrySet.add(entry);
     });

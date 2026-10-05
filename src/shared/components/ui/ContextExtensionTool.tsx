@@ -104,9 +104,7 @@ export const ContextExtensionTool = ({
             }}
           >
             <div className="mb-3 flex items-center justify-between gap-2">
-              <h2 className="text-sm font-semibold tracking-wide uppercase text-subtle">
-                {label}
-              </h2>
+              <h2 className="text-sm font-semibold tracking-wide uppercase text-subtle">{label}</h2>
               {count != null && <span className="text-xs text-subtle">{count}</span>}
             </div>
             {children}

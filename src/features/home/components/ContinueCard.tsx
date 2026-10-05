@@ -130,7 +130,9 @@ export const ContinueCard = ({
 
   return (
     <section className="rounded-2xl border surface-border surface card-hover-shadow pt-2 pb-4 px-4 md:pt-3 md:pb-5 md:px-5 space-y-3">
-      <h2 className="text-lg md:text-xl font-semibold text-center">{copy.homeRecentlyViewedTitle}</h2>
+      <h2 className="text-lg md:text-xl font-semibold text-center">
+        {copy.homeRecentlyViewedTitle}
+      </h2>
 
       <motion.div
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 no-select"

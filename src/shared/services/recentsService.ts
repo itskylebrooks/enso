@@ -67,9 +67,7 @@ const dedupeAndSort = (entries: RecentItem[]): RecentItem[] => {
     }
   });
 
-  return [...byKey.values()]
-    .sort((a, b) => b.lastOpenedAt - a.lastOpenedAt)
-    .slice(0, MAX_RECENTS);
+  return [...byKey.values()].sort((a, b) => b.lastOpenedAt - a.lastOpenedAt).slice(0, MAX_RECENTS);
 };
 
 const readRecents = (): RecentItem[] => {
