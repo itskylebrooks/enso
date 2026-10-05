@@ -1,19 +1,26 @@
 {
   "name": "enso",
-  "private": true,
   "version": "1.4.0",
+  "private": true,
   "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build:content": "tsx scripts/build-content.ts",
     "dev": "pnpm run build:content && next dev",
     "build": "pnpm run build:content && next build",
     "start": "next start",
-    "typecheck": "pnpm run build:content && next typegen && tsc --noEmit --pretty false",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
     "preview": "next start",
+    "typecheck": "pnpm run build:content && next typegen && tsc --noEmit --pretty false",
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
     "test": "vitest run",
-    "format": "prettier ."
+    "test:watch": "vitest",
+    "check": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",
