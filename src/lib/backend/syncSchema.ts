@@ -47,17 +47,19 @@ const StudyStatusEntrySchema = z
   })
   .strict();
 
-const StudyStatusSchema = z.record(StudyStatusEntrySchema).superRefine((entries, context) => {
-  Object.keys(entries).forEach((key) => {
-    if (!/^(technique|term|exercise):/.test(key) || key.length > 2048) {
-      context.addIssue({
-        code: z.ZodIssueCode.custom,
-        path: [key],
-        message: 'Invalid study status key',
-      });
-    }
+const StudyStatusSchema = z
+  .record(z.string(), StudyStatusEntrySchema)
+  .superRefine((entries, context) => {
+    Object.keys(entries).forEach((key) => {
+      if (!/^(technique|term|exercise):/.test(key) || key.length > 2048) {
+        context.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: [key],
+          message: 'Invalid study status key',
+        });
+      }
+    });
   });
-});
 
 const CollectionSchema = z
   .object({
@@ -166,7 +168,7 @@ export const SyncPayloadSchema = z
         homepage: timestamp,
       })
       .strict(),
-    tombstones: z.record(positiveTimestamp),
+    tombstones: z.record(z.string(), positiveTimestamp),
   })
   .strict();
 
